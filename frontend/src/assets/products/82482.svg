@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100">
+  <title>Wooden Picture Frame White Finish</title>
+  <defs>
+    <radialGradient id="light" cx="0.3" cy="0.1" r="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55" />
+      <stop offset="1" stop-color="#fff" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#86bfe8" />
+      <stop offset="1" stop-color="#d7ecfa" />
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.2" />
+    </filter>
+  </defs>
+  <rect width="160" height="100" fill="#d8e3d1" />
+  <rect width="160" height="100" fill="url(#light)" />
+  <ellipse cx="80" cy="84.5" rx="34" ry="3" fill="#3f5a3a" opacity="0.3" filter="url(#blur)" />
+  <rect x="57" y="16" width="52" height="68" rx="2.5" fill="#3f5a3a" opacity="0.25" filter="url(#blur)" />
+  <rect x="54" y="13" width="52" height="68" rx="2.5" fill="#fdfbf6" />
+  <path d="M54.8 13.8 61 20M105.2 13.8 99 20M54.8 80.2 61 74M105.2 80.2 99 74" stroke="#e2d9ca" stroke-width="0.9" />
+  <path d="M57.2 24V70M102.8 24V70M65 16.3H95M65 77.7H95" stroke="#efe8dc" stroke-width="0.8" stroke-linecap="round" />
+  <rect x="61" y="20" width="38" height="54" fill="#e4dccd" />
+  <rect x="62.5" y="21.5" width="35" height="51" fill="url(#sky)" />
+  <circle cx="88" cy="33" r="5" fill="#ffd166" />
+  <path d="M62.5 57C69 50.5 75 51.5 81 57C86 52.5 92 51 97.5 54.5V72.5H62.5Z" fill="#93c48b" />
+  <path d="M62.5 63.5C71 58.5 81 60 97.5 66V72.5H62.5Z" fill="#5f9e62" />
+</svg>

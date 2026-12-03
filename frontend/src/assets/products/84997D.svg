@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100">
+  <title>Pink 3 Piece Mini Dots Cutlery Set</title>
+  <defs>
+    <radialGradient id="light" cx="0.3" cy="0.1" r="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55" />
+      <stop offset="1" stop-color="#fff" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f1f4f6" />
+      <stop offset="0.55" stop-color="#b7c3ca" />
+      <stop offset="1" stop-color="#e3e9ec" />
+    </linearGradient>
+    <filter id="drop" x="-60%" y="-20%" width="220%" height="140%">
+      <feDropShadow dx="1.5" dy="2" stdDeviation="1.3" flood-color="#24543f" flood-opacity="0.28" />
+    </filter>
+    <g id="handle">
+      <rect x="-5.5" y="-38" width="11" height="37" rx="5.5" fill="#f48fb1" stroke="#e5759d" stroke-width="0.6" />
+      <g fill="#fff">
+        <circle cx="-2.2" cy="-31.5" r="1.25" />
+        <circle cx="2.2" cy="-25.5" r="1.25" />
+        <circle cx="-2.2" cy="-19.5" r="1.25" />
+        <circle cx="2.2" cy="-13.5" r="1.25" />
+        <circle cx="-2.2" cy="-7.5" r="1.25" />
+      </g>
+    </g>
+  </defs>
+  <rect width="160" height="100" fill="#d3ede3" />
+  <rect width="160" height="100" fill="url(#light)" />
+  <g transform="translate(54 92) rotate(-10)" filter="url(#drop)">
+    <rect x="-2" y="-47" width="4" height="10" fill="url(#steel)" />
+    <path d="M-4.5 -46V-80Q-4.5 -86 0.5 -86Q5 -85 5 -78L4 -46Z" fill="url(#steel)" stroke="#9aa8b0" stroke-width="0.5" />
+    <use href="#handle" />
+  </g>
+  <g transform="translate(80 92)" filter="url(#drop)">
+    <rect x="-2" y="-51" width="4" height="14" fill="url(#steel)" />
+    <ellipse cx="0" cy="-64" rx="9.5" ry="14" fill="url(#steel)" stroke="#9aa8b0" stroke-width="0.5" />
+    <ellipse cx="-2.8" cy="-67.5" rx="2.8" ry="6" fill="#fff" opacity="0.6" />
+    <use href="#handle" />
+  </g>
+  <g transform="translate(106 92) rotate(10)" filter="url(#drop)">
+    <rect x="-2" y="-49" width="4" height="12" fill="url(#steel)" />
+    <path d="M-7.2 -60H7.2V-55Q7.2 -48.5 0 -47.5Q-7.2 -48.5 -7.2 -55Z" fill="url(#steel)" />
+    <g fill="url(#steel)">
+      <rect x="-7.2" y="-81" width="2.4" height="23" rx="1.2" />
+      <rect x="-3.2" y="-81" width="2.4" height="23" rx="1.2" />
+      <rect x="0.8" y="-81" width="2.4" height="23" rx="1.2" />
+      <rect x="4.8" y="-81" width="2.4" height="23" rx="1.2" />
+    </g>
+    <use href="#handle" />
+  </g>
+</svg>

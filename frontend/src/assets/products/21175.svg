@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100">
+  <title>Gin + Tonic Diet Metal Sign</title>
+  <defs>
+    <radialGradient id="light" cx="0.3" cy="0.1" r="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55" />
+      <stop offset="1" stop-color="#fff" stop-opacity="0" />
+    </radialGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.2" />
+    </filter>
+  </defs>
+  <rect width="160" height="100" fill="#efd2c4" />
+  <rect width="160" height="100" fill="url(#light)" />
+  <rect x="36.5" y="16.5" width="92" height="72" rx="5" fill="#6d3b2a" opacity="0.3" filter="url(#blur)" />
+  <rect x="34" y="13" width="92" height="72" rx="5" fill="#f6eed8" />
+  <rect x="38.5" y="17.5" width="83" height="63" rx="3" fill="none" stroke="#2f6b6b" stroke-width="2.2" />
+  <rect x="41.6" y="20.6" width="76.8" height="56.8" rx="2" fill="none" stroke="#2f6b6b" stroke-width="0.7" />
+  <g fill="#b3a582">
+    <circle cx="36.6" cy="15.6" r="1.3" />
+    <circle cx="123.4" cy="15.6" r="1.3" />
+    <circle cx="36.6" cy="82.4" r="1.3" />
+    <circle cx="123.4" cy="82.4" r="1.3" />
+  </g>
+  <text x="80" y="31.5" text-anchor="middle" textLength="62" lengthAdjust="spacingAndGlyphs" font-family="Georgia, 'Times New Roman', serif" font-size="10" font-weight="700" fill="#2f6b6b">GIN + TONIC</text>
+  <path d="M60 53.5Q60.9 50.6 64 50Q60.9 49.4 60 46.5Q59.1 49.4 56 50Q59.1 50.6 60 53.5ZM100 53.5Q100.9 50.6 104 50Q100.9 49.4 100 46.5Q99.1 49.4 96 50Q99.1 50.6 100 53.5Z" fill="#c0392b" />
+  <path d="M72 37H88L86.6 63.6Q86.4 65 85 65H75Q73.6 65 73.4 63.6Z" fill="#eef7fa" />
+  <path d="M73.2 44H86.8L85.9 63.2H74.1Z" fill="#bfe3ec" />
+  <path d="M78 62 72.5 35.5" stroke="#d84343" stroke-width="2" stroke-linecap="round" />
+  <rect x="75" y="46.5" width="5" height="5" rx="1.1" fill="#fff" fill-opacity="0.75" transform="rotate(-10 77.5 49)" />
+  <rect x="80.6" y="50.8" width="5" height="5" rx="1.1" fill="#fff" fill-opacity="0.75" transform="rotate(12 83.1 53.3)" />
+  <g fill="#fff">
+    <circle cx="77" cy="57" r="0.8" />
+    <circle cx="82.5" cy="58.5" r="0.7" />
+    <circle cx="79.5" cy="61" r="0.8" />
+    <circle cx="84.3" cy="55.5" r="0.6" />
+  </g>
+  <path d="M72 37H88L86.6 63.6Q86.4 65 85 65H75Q73.6 65 73.4 63.6Z" fill="none" stroke="#2f6b6b" stroke-width="1.3" stroke-linejoin="round" />
+  <circle cx="87.5" cy="38.5" r="5.2" fill="#7cb342" />
+  <circle cx="87.5" cy="38.5" r="4.2" fill="#dcedc8" />
+  <path d="M87.5 34.5V42.5M83.5 38.5H91.5M84.7 35.7 90.3 41.3M90.3 35.7 84.7 41.3" stroke="#9ccc65" stroke-width="0.7" />
+  <text x="80" y="73.5" text-anchor="middle" textLength="20" lengthAdjust="spacingAndGlyphs" font-family="Georgia, 'Times New Roman', serif" font-size="6" font-weight="700" fill="#c0392b">DIET</text>
+</svg>

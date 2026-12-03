@@ -1,0 +1,16 @@
+# Start:  docker compose up -d --build     Stop:  docker compose down
+# Put APP_PASSWORD=... in a .env file next to this file first (it is gitignored).
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      APP_PASSWORD: ${APP_PASSWORD:?Set APP_PASSWORD in a .env file}
+      APP_USERNAME: ${APP_USERNAME:-admin}
+    volumes:
+      - shop-data:/data
+    restart: unless-stopped
+
+volumes:
+  shop-data:

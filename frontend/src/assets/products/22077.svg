@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100">
+  <title>6 Ribbons Rustic Charm</title>
+  <defs>
+    <radialGradient id="light" cx="0.3" cy="0.1" r="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55" />
+      <stop offset="1" stop-color="#fff" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="gingham" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#d9534f" />
+      <rect width="2" height="4" fill="#fff" fill-opacity="0.4" />
+      <rect width="4" height="2" fill="#fff" fill-opacity="0.4" />
+    </pattern>
+    <pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#e99aae" />
+      <circle cx="1" cy="1" r="0.75" fill="#fff" />
+      <circle cx="3" cy="3" r="0.75" fill="#fff" />
+    </pattern>
+    <pattern id="stripes" width="3.5" height="3.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="3.5" height="3.5" fill="#94b98f" />
+      <rect width="1.4" height="3.5" fill="#eaf3e6" />
+    </pattern>
+    <pattern id="burlap" width="2.4" height="2.4" patternUnits="userSpaceOnUse">
+      <rect width="2.4" height="2.4" fill="#c8a678" />
+      <path d="M0 1.2H2.4M1.2 0V2.4" stroke="#a7855a" stroke-width="0.55" />
+    </pattern>
+    <g id="reel">
+      <circle r="12.4" fill="none" stroke="#000" stroke-opacity="0.14" stroke-width="1.2" />
+      <circle r="9.6" fill="none" stroke="#000" stroke-opacity="0.07" stroke-width="0.6" />
+      <circle r="5.6" fill="#dcc6a2" stroke="#b39770" stroke-width="0.8" />
+      <circle r="2.2" fill="#7a6045" />
+    </g>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.2" />
+    </filter>
+  </defs>
+  <rect width="160" height="100" fill="#e5dff0" />
+  <rect width="160" height="100" fill="url(#light)" />
+  <ellipse cx="88" cy="87" rx="54" ry="3.2" fill="#4a3b63" opacity="0.28" filter="url(#blur)" />
+  <path d="M104 84.6C114 86.2 123 86.4 131 84.4C137 82.9 141 84 143.5 86.8" fill="none" stroke="url(#dots)" stroke-width="4.6" />
+  <circle cx="54" cy="72" r="13" fill="url(#gingham)" />
+  <circle cx="80" cy="72" r="13" fill="url(#burlap)" />
+  <circle cx="106" cy="72" r="13" fill="url(#dots)" />
+  <circle cx="67" cy="49.5" r="13" fill="url(#stripes)" />
+  <circle cx="93" cy="49.5" r="13" fill="#f6efe1" />
+  <circle cx="93" cy="49.5" r="11" fill="none" stroke="#cdbb9c" stroke-width="1.2" stroke-dasharray="0.8 1.6" />
+  <circle cx="80" cy="27" r="13" fill="#8fb0d2" />
+  <use href="#reel" x="54" y="72" />
+  <use href="#reel" x="80" y="72" />
+  <use href="#reel" x="106" y="72" />
+  <use href="#reel" x="67" y="49.5" />
+  <use href="#reel" x="93" y="49.5" />
+  <use href="#reel" x="80" y="27" />
+</svg>

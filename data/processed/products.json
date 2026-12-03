@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "source": "UCI Online Retail II (Chen, 2012), https://doi.org/10.24432/C5CG6D, CC BY 4.0",
+    "base_conversion": 0.1
+  },
+  "products": [
+    {
+      "id": "82482",
+      "name": "Wooden Picture Frame White Finish",
+      "current_price": 2.95,
+      "prices": [
+        2.06,
+        2.51,
+        2.95,
+        3.39,
+        3.84
+      ],
+      "elasticity": -1.269,
+      "base_conversion": 0.1,
+      "data": {
+        "orders": 1658,
+        "weeks": 92,
+        "price_levels": [
+          2.55,
+          2.95
+        ],
+        "elasticity_raw": -1.59,
+        "elasticity_se": 0.82,
+        "elasticity_shrunk": -1.269
+      }
+    },
+    {
+      "id": "20685",
+      "name": "Doormat Red Retrospot",
+      "current_price": 8.25,
+      "prices": [
+        5.77,
+        7.01,
+        8.25,
+        9.49,
+        10.72
+      ],
+      "elasticity": -2.834,
+      "base_conversion": 0.1,
+      "data": {
+        "orders": 1478,
+        "weeks": 101,
+        "price_levels": [
+          6.75,
+          7.49,
+          7.95,
+          8.25
+        ],
+        "elasticity_raw": -4.8,
+        "elasticity_se": 0.777,
+        "elasticity_shrunk": -2.834
+      }
+    },
+    {
+      "id": "22178",
+      "name": "Victorian Glass Hanging T-Light",
+      "current_price": 1.95,
+      "prices": [
+        1.36,
+        1.66,
+        1.95,
+        2.24,
+        2.54
+      ],
+      "elasticity": -0.634,
+      "base_conversion": 0.1,
+      "data": {
+        "orders": 1442,
+        "weeks": 103,
+        "price_levels": [
+          1.25,
+          1.95
+        ],
+        "elasticity_raw": -0.584,
+        "elasticity_se": 0.277,
+        "elasticity_shrunk": -0.634
+      }
+    },
+    {
+      "id": "21175",
+      "name": "Gin + Tonic Diet Metal Sign",
+      "current_price": 2.55,
+      "prices": [
+        1.78,
+        2.17,
+        2.55,
+        2.93,
+        3.31
+      ],
+      "elasticity": -0.9,
+      "base_conversion": 0.1,
+      "data": {
+        "orders": 1422,
+        "weeks": 98,
+        "price_levels": [
+          2.1,
+          2.55
+        ],
+        "elasticity_raw": -0.863,
+        "elasticity_se": 0.461,
+        "elasticity_shrunk": -0.9
+      }
+    },
+    {
+      "id": "22077",
+      "name": "6 Ribbons Rustic Charm",
+      "current_price": 1.95,
+      "prices": [
+        1.36,
+        1.66,
+        1.95,
+        2.24,
+        2.54
+      ],
+      "elasticity": -0.4,
+      "base_conversion": 0.1,
+      "data": {
+        "orders": 1361,
+        "weeks": 92,
+        "price_levels": [
+          1.65,
+          1.95
+        ],
+        "elasticity_raw": 0.117,
+        "elasticity_se": 0.687,
+        "elasticity_shrunk": -0.393
+      }
+    },
+    {
+      "id": "22558",
+      "name": "Clothes Pegs Retrospot Pack 24",
+      "current_price": 1.65,
+      "prices": [
+        1.15,
+        1.4,
+        1.65,
+        1.9,
+        2.15
+      ],
+      "elasticity": -2.035,
+      "base_conversion": 0.1,
+      "data": {
+        "orders": 1017,
+        "weeks": 70,
+        "price_levels": [
+          1.25,
+          1.49,
+          1.65
+        ],
+        "elasticity_raw": -2.925,
+        "elasticity_se": 0.695,
+        "elasticity_shrunk": -2.035
+      }
+    },
+    {
+      "id": "84997D",
+      "name": "Pink 3 Piece Mini Dots Cutlery Set",
+      "current_price": 4.15,
+      "prices": [
+        2.91,
+        3.53,
+        4.15,
+        4.77,
+        5.4
+      ],
+      "elasticity": -2.869,
+      "base_conversion": 0.1,
+      "data": {
+        "orders": 992,
+        "weeks": 99,
+        "price_levels": [
+          3.75,
+          4.15
+        ],
+        "elasticity_raw": -4.492,
+        "elasticity_se": 0.699,
+        "elasticity_shrunk": -2.869
+      }
+    },
+    {
+      "id": "79321",
+      "name": "Chilli Lights",
+      "current_price": 5.75,
+      "prices": [
+        4.02,
+        4.89,
+        5.75,
+        6.61,
+        7.48
+      ],
+      "elasticity": -0.4,
+      "base_conversion": 0.1,
+      "data": {
+        "orders": 922,
+        "weeks": 95,
+        "price_levels": [
+          4.95,
+          5.75
+        ],
+        "elasticity_raw": 0.391,
+        "elasticity_se": 0.814,
+        "elasticity_shrunk": -0.361
+      }
+    }
+  ]
+}

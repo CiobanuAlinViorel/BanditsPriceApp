@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100">
+  <title>Victorian Glass Hanging T-Light</title>
+  <defs>
+    <radialGradient id="bg" cx="0.5" cy="0.6" r="0.75">
+      <stop offset="0" stop-color="#4a557f" />
+      <stop offset="1" stop-color="#252b44" />
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd27f" stop-opacity="0.8" />
+      <stop offset="0.45" stop-color="#ffb74d" stop-opacity="0.25" />
+      <stop offset="1" stop-color="#ffb74d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d6e7ff" stop-opacity="0.4" />
+      <stop offset="0.5" stop-color="#d6e7ff" stop-opacity="0.1" />
+      <stop offset="1" stop-color="#d6e7ff" stop-opacity="0.32" />
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a8822a" />
+      <stop offset="0.5" stop-color="#ead07a" />
+      <stop offset="1" stop-color="#9c7624" />
+    </linearGradient>
+    <linearGradient id="cup" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9aa6b2" />
+      <stop offset="0.5" stop-color="#e6ebf0" />
+      <stop offset="1" stop-color="#8d99a6" />
+    </linearGradient>
+  </defs>
+  <rect width="160" height="100" fill="url(#bg)" />
+  <circle cx="80" cy="61" r="42" fill="url(#glow)" />
+  <path d="M80 0V15.5" stroke="#aab4c3" stroke-width="1.2" />
+  <circle cx="80" cy="18.3" r="2.8" fill="none" stroke="url(#brass)" stroke-width="1.6" />
+  <path d="M74.5 28C74.5 35 57 39 57 57C57 72 67.5 83 80 83C92.5 83 103 72 103 57C103 39 85.5 35 85.5 28Z" fill="url(#glass)" />
+  <path d="M71 69H89V76Q89 78 87 78H73Q71 78 71 76Z" fill="url(#cup)" />
+  <ellipse cx="80" cy="69" rx="9" ry="2.4" fill="#fff6dc" />
+  <path d="M80 68.5V65" stroke="#3b3027" stroke-width="0.9" stroke-linecap="round" />
+  <path d="M80 52.5C83.6 57.8 84.6 61.4 80 65.5C75.4 61.4 76.4 57.8 80 52.5Z" fill="#ffb300" />
+  <path d="M80 57.8C81.7 60.4 82.1 62.3 80 64.4C77.9 62.3 78.3 60.4 80 57.8Z" fill="#fff3c4" />
+  <path d="M74.5 28C74.5 35 57 39 57 57C57 72 67.5 83 80 83C92.5 83 103 72 103 57C103 39 85.5 35 85.5 28Z" fill="none" stroke="#e3eeff" stroke-opacity="0.8" stroke-width="1.4" />
+  <path d="M60.5 46.5C72 50.5 88 50.5 99.5 46.5" fill="none" stroke="#e3eeff" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="1.6 2.2" />
+  <path d="M63.5 50C61.5 58 63.5 67 69 73" fill="none" stroke="#fff" stroke-opacity="0.6" stroke-width="2.2" stroke-linecap="round" />
+  <circle cx="95" cy="49" r="1.6" fill="#fff" fill-opacity="0.65" />
+  <rect x="73" y="21" width="14" height="7.5" rx="2" fill="url(#brass)" />
+</svg>

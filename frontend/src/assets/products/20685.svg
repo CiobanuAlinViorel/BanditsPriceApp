@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100">
+  <title>Doormat Red Retrospot</title>
+  <defs>
+    <radialGradient id="light" cx="0.3" cy="0.1" r="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.55" />
+      <stop offset="1" stop-color="#fff" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="coir" width="2" height="1.6" patternUnits="userSpaceOnUse">
+      <path d="M0 0.8H2" stroke="#000" stroke-opacity="0.08" stroke-width="0.6" />
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" />
+    </filter>
+  </defs>
+  <rect width="160" height="100" fill="#e7e2da" />
+  <rect width="160" height="100" fill="url(#light)" />
+  <ellipse cx="80" cy="86" rx="58" ry="3.5" fill="#4e342e" opacity="0.3" filter="url(#blur)" />
+  <path d="M26 80H134V84.5Q134 86 132.5 86H27.5Q26 86 26 84.5Z" fill="#8e1c1c" />
+  <path d="M41 34H119L134 80H26Z" fill="#d32f2f" stroke="#d32f2f" stroke-width="2" stroke-linejoin="round" />
+  <path d="M41 34H119L134 80H26Z" fill="url(#coir)" />
+  <path d="M44.5 38.5H115.5L127.7 76H32.3Z" fill="none" stroke="#a71d1d" stroke-width="1.6" stroke-linejoin="round" />
+  <g fill="#fff4ee">
+    <ellipse cx="52.6" cy="43" rx="2.2" ry="1.6" />
+    <ellipse cx="63.5" cy="43" rx="2.2" ry="1.6" />
+    <ellipse cx="74.5" cy="43" rx="2.2" ry="1.6" />
+    <ellipse cx="85.5" cy="43" rx="2.2" ry="1.6" />
+    <ellipse cx="96.5" cy="43" rx="2.2" ry="1.6" />
+    <ellipse cx="107.5" cy="43" rx="2.2" ry="1.6" />
+    <ellipse cx="49.4" cy="51.5" rx="2.5" ry="1.8" />
+    <ellipse cx="59.6" cy="51.5" rx="2.5" ry="1.8" />
+    <ellipse cx="69.8" cy="51.5" rx="2.5" ry="1.8" />
+    <ellipse cx="80" cy="51.5" rx="2.5" ry="1.8" />
+    <ellipse cx="90.2" cy="51.5" rx="2.5" ry="1.8" />
+    <ellipse cx="100.4" cy="51.5" rx="2.5" ry="1.8" />
+    <ellipse cx="110.6" cy="51.5" rx="2.5" ry="1.8" />
+    <ellipse cx="47.8" cy="60.5" rx="2.8" ry="2" />
+    <ellipse cx="60.7" cy="60.5" rx="2.8" ry="2" />
+    <ellipse cx="73.6" cy="60.5" rx="2.8" ry="2" />
+    <ellipse cx="86.4" cy="60.5" rx="2.8" ry="2" />
+    <ellipse cx="99.3" cy="60.5" rx="2.8" ry="2" />
+    <ellipse cx="112.2" cy="60.5" rx="2.8" ry="2" />
+    <ellipse cx="44.2" cy="70" rx="3.1" ry="2.25" />
+    <ellipse cx="56.2" cy="70" rx="3.1" ry="2.25" />
+    <ellipse cx="68.1" cy="70" rx="3.1" ry="2.25" />
+    <ellipse cx="80" cy="70" rx="3.1" ry="2.25" />
+    <ellipse cx="91.9" cy="70" rx="3.1" ry="2.25" />
+    <ellipse cx="103.8" cy="70" rx="3.1" ry="2.25" />
+    <ellipse cx="115.8" cy="70" rx="3.1" ry="2.25" />
+  </g>
+</svg>

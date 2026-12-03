@@ -1,0 +1,13 @@
+.git
+.venv
+.vscode
+.env
+**/__pycache__
+**/*.pyc
+**/*.egg-info
+**/node_modules
+frontend/dist
+data/raw
+**/*.db
+notebooks
+tests

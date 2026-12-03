@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100">
+  <title>Chilli Lights</title>
+  <defs>
+    <radialGradient id="bg" cx="0.5" cy="0.45" r="0.8">
+      <stop offset="0" stop-color="#4b3760" />
+      <stop offset="1" stop-color="#241a30" />
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff7a59" stop-opacity="0.6" />
+      <stop offset="1" stop-color="#ff7a59" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="chilli" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff6f61" />
+      <stop offset="1" stop-color="#c62828" />
+    </linearGradient>
+    <g id="pepper">
+      <circle cx="0.5" cy="20" r="17" fill="url(#glow)" />
+      <path d="M0 -1V3" stroke="#2e7d32" stroke-width="1.4" stroke-linecap="round" />
+      <path d="M-4.5 5C-6.5 16 -3 27 4 35C3 25 5.5 15 4.5 5Z" fill="url(#chilli)" />
+      <path d="M-5.3 5.6Q0 1 5.3 5.6Q4 8.6 0 8.1Q-4 8.6 -5.3 5.6Z" fill="#43a047" />
+      <path d="M-2.3 10.5C-3 17 -1.6 23 1 28" fill="none" stroke="#fff" stroke-opacity="0.55" stroke-width="1.2" stroke-linecap="round" />
+    </g>
+  </defs>
+  <rect width="160" height="100" fill="url(#bg)" />
+  <g fill="#fff" fill-opacity="0.35">
+    <circle cx="10" cy="80" r="0.8" />
+    <circle cx="33" cy="8" r="0.6" />
+    <circle cx="61" cy="88" r="0.7" />
+    <circle cx="99" cy="9" r="0.8" />
+    <circle cx="128" cy="86" r="0.6" />
+    <circle cx="151" cy="58" r="0.7" />
+  </g>
+  <path d="M-5 14Q80 66 165 14" fill="none" stroke="#2e7d32" stroke-width="1.6" />
+  <use href="#pepper" transform="translate(16 25.3) rotate(6) scale(1.1)" />
+  <use href="#pepper" transform="translate(48 36.3) rotate(-4) scale(-1.1 1.1)" />
+  <use href="#pepper" transform="translate(80 40) rotate(3) scale(1.1)" />
+  <use href="#pepper" transform="translate(112 36.3) rotate(-5) scale(-1.1 1.1)" />
+  <use href="#pepper" transform="translate(144 25.3) rotate(5) scale(1.1)" />
+</svg>
